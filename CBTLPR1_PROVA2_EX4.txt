@@ -1,0 +1,27 @@
+// Fernanda Cristina Oliveira Pinheiro - Letícia Amaral Xavier
+// Exercício 4: Escreva todo o resultado obtido no exercício 3 em um arquivo texto.
+
+===== DADOS DA CONSULTA P1 =====
+Data: 25/06/26
+Hora: 14:30:00
+Paciente: Maria Silva
+Médico: Dr. João Pereira
+
+===== CADASTRO DA CONSULTA P2 =====
+
+===== DADOS DA CONSULTA P2 =====
+Data: 23/05/26
+Hora: 20:50:00
+Paciente: Letícia
+Médico: José
+
+===== ALTERANDO OS DADOS DA CONSULTA P1 =====
+
+===== DADOS ATUALIZADOS DA CONSULTA P1 =====
+Data: 07/08/29
+Hora: 12:00:00
+Paciente: Fernanda
+Médico: Maria
+
+===== QUANTIDADE FINAL DE CONSULTAS =====
+Quantidade de consultas: 2
