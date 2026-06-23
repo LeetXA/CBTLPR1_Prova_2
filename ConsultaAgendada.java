@@ -14,11 +14,10 @@ public class ConsultaAgendada {
     private static int quantidade = 0;
     private String nomeMedico;
 
-    private Scanner entrada = new Scanner(System.in);
+    private final Scanner entrada = new Scanner(System.in);
 
     // =========================
     // CONSTRUTOR VAZIO
-    // Permite digitar data, hora, paciente e médico
 
     public ConsultaAgendada() {
         this.setData();
@@ -31,13 +30,12 @@ public class ConsultaAgendada {
 
     // =========================
     // CONSTRUTOR COM PARÂMETROS
-    // Recebe hora, minuto, segundo, dia, mês, ano, paciente e médico
 
     public ConsultaAgendada(int h, int mi, int s, int d, int m, int a, String p, String medico) {
-        this.data = new Data(d, m, a);
-        this.hora = new Hora(h, mi, s);
-        this.nomePaciente = p;
-        this.nomeMedico = medico;
+        this.setData(d, m, a);
+        this.setHora(h, mi, s);
+        this.setNomePaciente(p);
+        this.setNomeMedico(medico);
 
         quantidade++;
     }
@@ -46,10 +44,20 @@ public class ConsultaAgendada {
     // CONSTRUTOR COM OBJETOS DATA E HORA
 
     public ConsultaAgendada(Data d, Hora h, String p, String medico) {
-        this.data = d;
-        this.hora = h;
-        this.nomePaciente = p;
-        this.nomeMedico = medico;
+        this.data = new Data(
+                d.getDia(),
+                d.getMes(),
+                d.getAno()
+        );
+
+        this.hora = new Hora(
+                h.getHor(),
+                h.getMin(),
+                h.getSeg()
+        );
+
+        this.setNomePaciente(p);
+        this.setNomeMedico(medico);
 
         quantidade++;
     }
@@ -75,7 +83,6 @@ public class ConsultaAgendada {
 
     // =========================
     // SETTERS SEM PARÂMETROS
-    // Permitem digitar novos valores
 
     public void setData() {
         this.data = new Data();
@@ -86,7 +93,7 @@ public class ConsultaAgendada {
     }
 
     public void setNomePaciente() {
-        entrada.nextLine(); 
+        entrada.nextLine();
         System.out.print("Digite o nome do paciente: ");
         this.nomePaciente = entrada.nextLine();
     }
